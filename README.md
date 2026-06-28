@@ -100,7 +100,8 @@ To get a local copy up and running follow these simple example steps.
 
 ### Install
 
-### Usage
+### Usage<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/787997b5-3b01-4717-8dc5-ae6c6fc7e9a4" />
+
 
 ### Run tests
 
